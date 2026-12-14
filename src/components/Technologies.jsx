@@ -120,14 +120,14 @@ const categories = [
       { label: 'JavaScript', icon: 'devicon-javascript-plain' },
       { label: 'TypeScript', icon: 'devicon-typescript-plain' },
       { label: 'Python', icon: 'devicon-python-plain' },
-      { label: 'Java', icon: 'devicon-java-plain' },
+      { label: 'PHP', icon: 'devicon-php-plain' },
     ],
   },
   {
-    name: 'Frontend & UI',
+    name: 'Frontend & Mobile',
     items: [
       { label: 'React', icon: 'devicon-react-original' },
-      { label: 'Next.js', icon: 'devicon-nextjs-plain' },
+      { label: 'React Native', icon: 'devicon-react-original' },
       { label: 'Tailwind CSS', icon: 'devicon-tailwindcss-original' },
       { label: 'Vite', icon: 'devicon-vitejs-plain' },
     ],
@@ -137,25 +137,26 @@ const categories = [
     items: [
       { label: 'Node.js', icon: 'devicon-nodejs-plain' },
       { label: 'Express', icon: 'devicon-express-original' },
+      { label: 'Django', icon: 'devicon-django-plain' },
       { label: 'Socket.io', icon: 'devicon-socketio-original' },
-      { label: 'HTML5', icon: 'devicon-html5-plain' },
     ],
   },
   {
-    name: 'Databases & ORM',
+    name: 'Databases & Caching',
     items: [
       { label: 'MongoDB', icon: 'devicon-mongodb-plain' },
-      { label: 'Prisma', icon: 'devicon-prisma-original' },
       { label: 'PostgreSQL', icon: 'devicon-postgresql-plain' },
+      { label: 'Redis', icon: 'devicon-redis-plain' },
+      { label: 'SQLite', icon: 'devicon-sqlite-plain' },
     ],
   },
   {
-    name: 'Deployment & Tools',
+    name: 'Tools & Deployment',
     items: [
       { label: 'Git', icon: 'devicon-git-plain' },
       { label: 'GitHub', icon: 'devicon-github-original' },
       { label: 'Vercel', icon: 'devicon-vercel-original' },
-      { label: 'Linux', icon: 'devicon-linux-plain' },
+      { label: 'HTML5', icon: 'devicon-html5-plain' },
     ],
   },
 ];

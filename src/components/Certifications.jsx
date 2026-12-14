@@ -123,52 +123,52 @@ const VerifyLink = styled.a`
 
 const shippedRepos = [
   {
-    stack: 'Next.js 15 · TS',
-    title: 'Lost & Found India Platform',
+    stack: 'React · Tailwind',
+    title: 'Personal Portfolio (Vercel)',
     date: 'Live on Vercel',
-    url: 'https://lost-and-found-xi-sable.vercel.app',
+    url: 'https://portfolio-n9w7.vercel.app',
   },
   {
-    stack: 'Node.js · Vanilla JS',
-    title: 'Lumen Zero-Dependency Store',
+    stack: 'Full-Stack · Mobile',
+    title: 'X-Clone Social Platform',
     date: 'Live on Vercel',
-    url: 'https://ecommerce-lumen.vercel.app',
+    url: 'https://x-clone-beryl-three.vercel.app',
   },
   {
-    stack: 'JavaScript · Live',
-    title: 'Real-Time Chat Application',
+    stack: 'Node.js · Express',
+    title: 'PDF Converter Web App',
     date: 'Live on Vercel',
-    url: 'https://real-time-chat-application-eight-xi.vercel.app',
+    url: 'https://pdf-converter-eight-ecru.vercel.app',
   },
   {
-    stack: 'React · Vite',
-    title: 'StreamVibe Streaming Homepage',
+    stack: 'MERN · Security',
+    title: 'JWT Authentication App',
     date: 'Live on Vercel',
-    url: 'https://stream-vibe-ten-phi.vercel.app',
+    url: 'https://jwt-auth-app-omega.vercel.app',
   },
   {
-    stack: '3D Web · HTML',
-    title: '3D E-Commerce Storefront',
+    stack: 'PHP · Collaborative',
+    title: 'Full-Stack Group Project',
     date: 'Live on Vercel',
-    url: 'https://3d-ecommerce-jade.vercel.app',
+    url: 'https://groupproject-five.vercel.app',
   },
   {
-    stack: 'React · Productivity',
-    title: 'Production React To-Do List',
-    date: 'Live on Vercel',
-    url: 'https://to-do-list-vishuukj.vercel.app',
+    stack: 'PERN · Neon · Arcjet',
+    title: 'Product Store Platform',
+    date: 'GitHub Repo (★ 1)',
+    url: 'https://github.com/utsav-kumar7856891309/product-store',
   },
   {
-    stack: 'Java · Finance',
-    title: 'Payroll Tax Calculator & Analyzer',
+    stack: 'Full-Stack · Assessment',
+    title: 'Talented-IQ Interview App',
+    date: 'GitHub Repo (★ 1)',
+    url: 'https://github.com/utsav-kumar7856891309/talented-IQ',
+  },
+  {
+    stack: 'Expo · React Native',
+    title: 'Expo E-Commerce Mobile App',
     date: 'GitHub Repo',
-    url: 'https://github.com/vishuukj/payrol-tax-calculator',
-  },
-  {
-    stack: 'Python · AI Agent',
-    title: 'Coral Agent & Hackathon Builds',
-    date: 'GitHub Repo',
-    url: 'https://github.com/vishuukj/coral-agent',
+    url: 'https://github.com/utsav-kumar7856891309/expo-ecommerce',
   },
 ];
 
@@ -179,7 +179,7 @@ export default function Certifications() {
         <h2 className="section-title">Shipped &amp; Live</h2>
         <Subtitle>
           A quick directory of live Vercel deployments and public repositories
-          from github.com/vishuukj.
+          from github.com/utsav-kumar7856891309.
         </Subtitle>
       </HeaderWrap>
 

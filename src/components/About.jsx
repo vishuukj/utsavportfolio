@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
-import { Target, Lightbulb, Rocket, User } from 'lucide-react';
+import { Layers, Smartphone, Server, Zap } from 'lucide-react';
 
 const AboutSection = styled.section`
   padding: 100px 2rem;
@@ -108,24 +108,24 @@ const CardDesc = styled.p`
 
 const pillars = [
   {
-    icon: Target,
-    title: 'Product Focus',
-    desc: 'Shipping small, useful, production-ready products over vague claims.',
+    icon: Layers,
+    title: 'Full-Stack Web',
+    desc: 'Building scalable MERN, PERN, and Django platforms from API to UI.',
   },
   {
-    icon: Lightbulb,
-    title: 'Systems Thinking',
-    desc: 'From predictive memory allocators to privacy-first multi-tenant architectures.',
+    icon: Smartphone,
+    title: 'Mobile & Expo',
+    desc: 'Cross-platform iOS & Android apps with React Native, Expo, and Convex.',
   },
   {
-    icon: Rocket,
-    title: 'Full-Stack Velocity',
-    desc: 'End-to-end execution across Next.js, React, Node.js, Prisma, and MongoDB.',
+    icon: Zap,
+    title: 'Real-Time Apps',
+    desc: 'Low-latency chat, video calling, and collaborative apps with Socket.io.',
   },
   {
-    icon: User,
-    title: 'Building in Public',
-    desc: 'Sharing open-source experiments, live Vercel apps, and continuous learnings.',
+    icon: Server,
+    title: 'Secure Backends',
+    desc: 'JWT auth, Razorpay payments, Redis caching, Cloudinary, and Arcjet protection.',
   },
 ];
 
@@ -139,23 +139,21 @@ export default function About() {
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.7 }}
         >
-          <Eyebrow>Meet Vishal Kumar</Eyebrow>
+          <Eyebrow>Meet Utsav Kumar</Eyebrow>
           <Heading>Beyond the Lines of Code</Heading>
           <BodyText>
-            Hey there! I&apos;m <strong>Vishal Kumar</strong> (
-            <strong>@vishuukj</strong>), a technical founder and full-stack
-            developer dedicated to{' '}
-            <strong>building useful things and learning in public</strong>. Across
-            20+ public repositories, I focus on turning real-world problems into
-            clean, fast, deployed software.
+            Hey there! I&apos;m <strong>Utsav Kumar</strong> (
+            <strong>@utsav-kumar7856891309</strong>), a full-stack web and
+            mobile developer who loves turning ambitious product ideas into
+            complete, working applications across{' '}
+            <strong>53 public GitHub repositories</strong>.
           </BodyText>
           <BodyText>
-            My work spans{' '}
-            <strong>privacy-first civic platforms</strong>,{' '}
-            <strong>real-time chat &amp; e-commerce applications</strong>, and{' '}
-            <strong>predictive systems engineering</strong>. Whether architecting
-            a Next.js 15 + Prisma platform or crafting a zero-dependency Node.js
-            storefront, I value craftsmanship, clarity, and shipping real proof.
+            From <strong>MERN &amp; PERN web apps</strong> and{' '}
+            <strong>real-time Socket.io chat &amp; video platforms</strong> to{' '}
+            <strong>React Native + Expo mobile apps</strong> and{' '}
+            <strong>Python / Django hostel management systems</strong>, I build
+            end-to-end software with payments, authentication, and clean UX.
           </BodyText>
         </LeftCol>
 

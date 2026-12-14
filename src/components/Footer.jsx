@@ -18,7 +18,7 @@ export default function Footer() {
   return (
     <FooterBar>
       <div className="container">
-        Built with React &amp; Framer Motion by <span>Vishal Kumar</span> (@vishuukj) © 2026
+        Built with React &amp; Framer Motion by <span>Utsav Kumar</span> (@utsav-kumar7856891309) © 2026
       </div>
     </FooterBar>
   );

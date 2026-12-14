@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Globe, CodeXml, ExternalLink } from 'lucide-react';
+import { Github, Globe, CodeXml, Shield, ExternalLink } from 'lucide-react';
 
 const PlatformsSection = styled.section`
   padding: 120px 0;
@@ -92,27 +92,27 @@ const TrackLink = styled.span`
 const platforms = [
   {
     name: 'GitHub Profile',
-    label: '@vishuukj',
+    label: '@utsav-kumar7856891309',
     icon: Github,
-    url: 'https://github.com/vishuukj',
-  },
-  {
-    name: 'LinkedIn',
-    label: 'Connect',
-    icon: Linkedin,
-    url: 'https://www.linkedin.com/in/vishal-kumar-26443128b',
+    url: 'https://github.com/utsav-kumar7856891309',
   },
   {
     name: 'All Repositories',
-    label: '20 Public Repos',
+    label: '53 Public Repos',
     icon: CodeXml,
-    url: 'https://github.com/vishuukj?tab=repositories',
+    url: 'https://github.com/utsav-kumar7856891309?tab=repositories',
   },
   {
-    name: 'Lost & Found Live',
+    name: 'X-Clone Live',
     label: 'Vercel App',
     icon: Globe,
-    url: 'https://lost-and-found-xi-sable.vercel.app',
+    url: 'https://x-clone-beryl-three.vercel.app',
+  },
+  {
+    name: 'JWT Auth Live',
+    label: 'Vercel App',
+    icon: Shield,
+    url: 'https://jwt-auth-app-omega.vercel.app',
   },
 ];
 
@@ -122,8 +122,8 @@ export default function Platforms() {
       <HeaderWrap>
         <h2 className="section-title">Developer Links</h2>
         <Subtitle>
-          Explore my open-source repositories, contributions, and live deployed
-          applications.
+          Explore my open-source repositories, full-stack builds, and live
+          Vercel deployments.
         </Subtitle>
       </HeaderWrap>
 

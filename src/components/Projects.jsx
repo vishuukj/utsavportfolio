@@ -4,14 +4,14 @@ import Tilt from 'react-parallax-tilt';
 import {
   Github,
   ArrowUpRight,
-  Shield,
+  Building2,
   ShoppingBag,
   MessageCircle,
-  Cpu,
-  Play,
+  Video,
+  Music,
+  Smartphone,
+  Share2,
   FileText,
-  Box,
-  CheckSquare,
 } from 'lucide-react';
 
 const ProjectsSection = styled.section`
@@ -26,7 +26,7 @@ const HeaderWrap = styled.div`
 `;
 
 const Subtitle = styled.p`
-  max-width: 620px;
+  max-width: 640px;
   text-align: center;
   color: var(--color-text-muted);
   font-size: 1.05rem;
@@ -239,92 +239,92 @@ const LaunchLink = styled.a`
 
 const projects = [
   {
-    title: 'Lost & Found India',
-    badge: 'Flagship Platform',
-    metric: '36 States & UTs · Multi-Tenant · DPDP-Aligned',
+    title: 'Hostal Booking & Management',
+    badge: 'Python · Django',
+    metric: 'Allocations · Approvals · Finance · Audit Logs',
     gradient: 'linear-gradient(135deg, #2b1810 0%, #4d1f0d 50%, #1d1d22 100%)',
-    icon: Shield,
-    desc: 'Privacy-first, multi-tenant Lost & Found platform connecting citizens, campuses, and transit hubs across India with hidden ownership clues, RBAC, rate limiting, and audit logs.',
-    tags: ['Next.js 15', 'TypeScript', 'Prisma', 'MongoDB'],
-    repo: 'https://github.com/vishuukj/lost-and-found-',
-    demo: 'https://lost-and-found-xi-sable.vercel.app',
+    icon: Building2,
+    desc: 'Comprehensive Django hostel management platform covering student accounts, room allocations, approvals, room exchanges, finance tracking, notifications, and audit reports.',
+    tags: ['Python', 'Django', 'SQLite', 'Full-Stack'],
+    repo: 'https://github.com/utsav-kumar7856891309/hostal-booking',
+    demo: null,
   },
   {
-    title: 'Lumen E-Commerce',
-    badge: 'Full-Stack Store',
-    metric: 'Zero-Dependency · Storefront + Admin CRUD',
+    title: 'Stores E-Commerce Platform',
+    badge: 'MERN · Razorpay',
+    metric: 'Redis · Cloudinary · SendGrid · JWT Auth',
     gradient: 'linear-gradient(135deg, #1f1b24 0%, #3d1c12 55%, #18181b 100%)',
     icon: ShoppingBag,
-    desc: 'Modern, zero-dependency full-stack e-commerce web app built with Node.js and vanilla JS featuring live search, filters, dark mode, wishlist, coupons, 3-step checkout, and Admin panel.',
-    tags: ['Node.js', 'JavaScript', 'Full-Stack'],
-    repo: 'https://github.com/vishuukj/ecommerce-lumen-',
-    demo: 'https://ecommerce-lumen.vercel.app',
+    desc: 'Full-stack e-commerce platform built with Express, MongoDB, Redis caching, Cloudinary media uploads, Razorpay checkout, and automated SendGrid/Nodemailer notifications.',
+    tags: ['Node.js', 'MongoDB', 'Redis', 'Razorpay'],
+    repo: 'https://github.com/utsav-kumar7856891309/stores',
+    demo: null,
   },
   {
-    title: 'Real-Time Chat Application',
-    badge: 'Live Messaging',
-    metric: 'Instant Delivery · Real-Time Rooms',
+    title: 'MERN Real-Time Chat App',
+    badge: 'Socket.io · Live',
+    metric: 'Instant Messaging · JWT · MongoDB',
     gradient: 'linear-gradient(135deg, #182026 0%, #422014 50%, #1a1a1d 100%)',
     icon: MessageCircle,
-    desc: 'Real-time messaging web application built in JavaScript allowing users to communicate instantaneously with live updates and a clean, responsive chat interface.',
-    tags: ['JavaScript', 'Real-Time', 'Web App'],
-    repo: 'https://github.com/vishuukj/real-time-chat-application',
-    demo: 'https://real-time-chat-application-eight-xi.vercel.app',
-  },
-  {
-    title: 'StreamVibe',
-    badge: 'Streaming UI',
-    metric: 'React + Vite · Reusable Architecture',
-    gradient: 'linear-gradient(135deg, #22161b 0%, #4a1f10 50%, #19191d 100%)',
-    icon: Play,
-    desc: 'Responsive streaming platform homepage engineered with React, Vite, JSX, reusable modular components, and clean prop-driven UI architecture.',
-    tags: ['React', 'Vite', 'Responsive UI'],
-    repo: 'https://github.com/vishuukj/stream-vibe',
-    demo: 'https://stream-vibe-ten-phi.vercel.app',
-  },
-  {
-    title: '3D E-Commerce Storefront',
-    badge: 'Interactive 3D',
-    metric: '3D Product Showcase · Live on Vercel',
-    gradient: 'linear-gradient(135deg, #1c1926 0%, #462112 50%, #18181c 100%)',
-    icon: Box,
-    desc: 'Interactive 3D e-commerce web storefront built to deliver immersive product exploration and modern shopping UX directly in the browser.',
-    tags: ['3D Web', 'HTML5', 'Interactive UI'],
-    repo: 'https://github.com/vishuukj/3d-ecommerce-',
-    demo: 'https://3d-ecommerce-jade.vercel.app',
-  },
-  {
-    title: 'Production React To-Do List',
-    badge: 'Productivity App',
-    metric: 'Priorities · Due Dates · Progress Tracking',
-    gradient: 'linear-gradient(135deg, #19221f 0%, #402011 50%, #181a1d 100%)',
-    icon: CheckSquare,
-    desc: 'Production-ready React task manager with priorities, due dates, smart filtering, sorting, and live completion progress tracking.',
-    tags: ['React', 'JavaScript', 'State Management'],
-    repo: 'https://github.com/vishuukj/To-Do-List',
-    demo: 'https://to-do-list-vishuukj.vercel.app',
-  },
-  {
-    title: 'Smart Memory Allocation System',
-    badge: 'Systems Engineering',
-    metric: 'Predictive Pre-Allocation · ★ 1 Star',
-    gradient: 'linear-gradient(135deg, #241914 0%, #381b10 50%, #16181c 100%)',
-    icon: Cpu,
-    desc: 'Predicts memory usage patterns by analyzing past behavior to pre-allocate memory, reduce fragmentation, and dynamically adapt to workloads for faster execution.',
-    tags: ['JavaScript', 'Systems', 'Optimization'],
-    repo: 'https://github.com/vishuukj/smart-memory-allocation-system',
+    desc: 'Full-stack real-time chat application engineered with MongoDB, Express, React, Node.js, Socket.io, bcryptjs, and JWT cookie-based authentication.',
+    tags: ['React', 'Socket.io', 'Express', 'MongoDB'],
+    repo: 'https://github.com/utsav-kumar7856891309/mern-chat-app',
     demo: null,
   },
   {
-    title: 'Web PDF Editor',
-    badge: 'Document Tool',
-    metric: 'Layout-Preserving · PDF.js + pdf-lib',
+    title: 'Streamify Video Calls',
+    badge: 'Real-Time Video',
+    metric: 'Full-Stack Video Calling · ★ 1 Star',
+    gradient: 'linear-gradient(135deg, #22161b 0%, #4a1f10 50%, #19191d 100%)',
+    icon: Video,
+    desc: 'Real-time video calling and communication web application featuring dedicated backend signaling and a responsive React frontend.',
+    tags: ['JavaScript', 'Node.js', 'Real-Time Video'],
+    repo: 'https://github.com/utsav-kumar7856891309/streamify-video-calls',
+    demo: null,
+  },
+  {
+    title: 'Songify Music Platform',
+    badge: 'TypeScript · ★ 1',
+    metric: 'Type-Safe Full-Stack Streaming',
+    gradient: 'linear-gradient(135deg, #1c1926 0%, #462112 50%, #18181c 100%)',
+    icon: Music,
+    desc: 'Full-stack music streaming web application built with TypeScript across both frontend and backend for audio discovery and playback.',
+    tags: ['TypeScript', 'React', 'Node.js'],
+    repo: 'https://github.com/utsav-kumar7856891309/songify',
+    demo: null,
+  },
+  {
+    title: 'X-Clone Social Platform',
+    badge: 'Live on Vercel',
+    metric: 'Backend API + Mobile Client',
+    gradient: 'linear-gradient(135deg, #19221f 0%, #402011 50%, #181a1d 100%)',
+    icon: Share2,
+    desc: 'Full-stack X (Twitter) clone combining a custom Node.js backend service with a mobile frontend experience, deployed live on Vercel.',
+    tags: ['JavaScript', 'Mobile', 'Backend API'],
+    repo: 'https://github.com/utsav-kumar7856891309/X-CLONE',
+    demo: 'https://x-clone-beryl-three.vercel.app',
+  },
+  {
+    title: 'RN Todo & Expo E-Commerce',
+    badge: 'React Native · Expo',
+    metric: 'Expo Router · Convex · TypeScript',
+    gradient: 'linear-gradient(135deg, #241914 0%, #381b10 50%, #16181c 100%)',
+    icon: Smartphone,
+    desc: 'Cross-platform mobile apps built with React Native, Expo Router, TypeScript, Reanimated, and Convex real-time sync.',
+    tags: ['React Native', 'Expo', 'Convex', 'TypeScript'],
+    repo: 'https://github.com/utsav-kumar7856891309/rn-todo-app',
+    demo: null,
+  },
+  {
+    title: 'PDF Converter Web App',
+    badge: 'Live on Vercel',
+    metric: 'Full-Stack Document Utility',
     gradient: 'linear-gradient(135deg, #1b1e24 0%, #3f1d11 50%, #18181b 100%)',
     icon: FileText,
-    desc: 'Browser-based PDF editor that lets users upload, view, edit text, annotate, and save PDF documents while preserving original formatting.',
-    tags: ['PDF.js', 'pdf-lib', 'JavaScript'],
-    repo: 'https://github.com/vishuukj/pdfeditor',
-    demo: null,
+    desc: 'Full-stack PDF conversion web application with dedicated backend processing and a clean frontend interface deployed on Vercel.',
+    tags: ['JavaScript', 'Node.js', 'Vercel'],
+    repo: 'https://github.com/utsav-kumar7856891309/pdf-converter',
+    demo: 'https://pdf-converter-eight-ecru.vercel.app',
   },
 ];
 
@@ -334,8 +334,9 @@ export default function Projects() {
       <HeaderWrap>
         <h2 className="section-title">Selected Works</h2>
         <Subtitle>
-          Products and proof from github.com/vishuukj — spanning privacy-first
-          platforms, real-time web apps, and systems tooling.
+          Featured projects from github.com/utsav-kumar7856891309 — spanning
+          MERN &amp; Django web platforms, React Native mobile apps, and
+          real-time systems.
         </Subtitle>
       </HeaderWrap>
 

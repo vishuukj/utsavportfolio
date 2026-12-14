@@ -83,6 +83,7 @@ const InfoSub = styled.span`
 
 const SocialLinksRow = styled.div`
   display: flex;
+  flex-wrap: wrap;
   gap: 1.5rem;
   margin-top: 0.25rem;
 `;
@@ -260,8 +261,8 @@ export default function Contact() {
       <HeaderWrap>
         <h2 className="section-title">Start a Conversation</h2>
         <Subtitle>
-          Have a product idea, open-source collaboration, or engineering role in
-          mind? Reach out and let&apos;s build something useful together.
+          Have a full-stack web app, mobile build, or developer role in mind?
+          Reach out and let&apos;s build something impactful together.
         </Subtitle>
       </HeaderWrap>
 
@@ -276,11 +277,11 @@ export default function Contact() {
             <InfoLabel>GitHub Handle</InfoLabel>
             <InfoValue>
               <a
-                href="https://github.com/vishuukj"
+                href="https://github.com/utsav-kumar7856891309"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                github.com/vishuukj
+                github.com/utsav-kumar7856891309
               </a>
             </InfoValue>
           </InfoBlock>
@@ -288,32 +289,32 @@ export default function Contact() {
           <InfoBlock>
             <InfoLabel>Focus &amp; Availability</InfoLabel>
             <InfoValue>India</InfoValue>
-            <InfoSub>Open to remote roles &amp; founder collaborations</InfoSub>
+            <InfoSub>Open to full-stack &amp; React Native roles</InfoSub>
           </InfoBlock>
 
           <InfoBlock>
-            <InfoLabel>Social Networks</InfoLabel>
+            <InfoLabel>Quick Links</InfoLabel>
             <SocialLinksRow>
               <SocialTextLink
-                href="https://github.com/vishuukj"
+                href="https://github.com/utsav-kumar7856891309"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 GITHUB
               </SocialTextLink>
               <SocialTextLink
-                href="https://www.linkedin.com/in/vishal-kumar-26443128b"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                LINKEDIN
-              </SocialTextLink>
-              <SocialTextLink
-                href="https://github.com/vishuukj?tab=repositories"
+                href="https://github.com/utsav-kumar7856891309?tab=repositories"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 REPOSITORIES
+              </SocialTextLink>
+              <SocialTextLink
+                href="https://portfolio-n9w7.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                VERCEL PORTFOLIO
               </SocialTextLink>
             </SocialLinksRow>
           </InfoBlock>
@@ -395,7 +396,7 @@ export default function Contact() {
 
           {status === 'success' && (
             <StatusBanner>
-              Transmission Received. Vishal will be in touch shortly.
+              Transmission Received. Utsav will be in touch shortly.
             </StatusBanner>
           )}
         </FormCard>

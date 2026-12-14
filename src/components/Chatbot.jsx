@@ -180,21 +180,21 @@ const SendBtn = styled.button`
 function getBotReply(text) {
   const lower = text.toLowerCase();
   if (lower.includes('hello') || lower.includes('hi') || lower.includes('hey')) {
-    return "Hello! Welcome to Vishal Kumar's portfolio (@vishuukj). Ask me about his skills, GitHub projects, live Vercel apps, or how to connect!";
+    return "Hello! Welcome to Utsav Kumar's portfolio (@utsav-kumar7856891309). Ask me about his skills, MERN/Django projects, React Native apps, or live demos!";
   }
   if (lower.includes('skill') || lower.includes('tech') || lower.includes('stack')) {
-    return 'Vishal builds with JavaScript, TypeScript, Next.js 15, React, Vite, Node.js, Express, Prisma, MongoDB, Tailwind CSS, Python, Java, and Vercel.';
+    return 'Utsav builds with JavaScript, TypeScript, Python, Django, React, React Native (Expo), Node.js, Express, Socket.io, MongoDB, PostgreSQL, Redis, Tailwind CSS, and Vercel.';
   }
   if (lower.includes('project') || lower.includes('work') || lower.includes('repo')) {
-    return 'Top projects include Lost & Found India (Next.js 15 + Prisma + MongoDB), Lumen E-Commerce (zero-dependency Node.js), Real-Time Chat App, Smart Memory Allocation System, StreamVibe, and Web PDF Editor.';
+    return 'Featured projects include Hostal Booking (Django), Stores E-Commerce (MERN + Razorpay + Redis), MERN Chat App, Streamify Video Calls, Songify (TypeScript), X-Clone, RN Todo App, and PDF Converter.';
   }
   if (lower.includes('live') || lower.includes('demo') || lower.includes('vercel')) {
-    return 'You can try Lost & Found India, Lumen E-Commerce, Real-Time Chat, StreamVibe, 3D E-Commerce, and the React To-Do List live on Vercel right from the Projects and Shipped sections!';
+    return 'Live Vercel deployments include X-Clone, PDF Converter, JWT Auth App, Group Project, and Portfolio — accessible directly in the Selected Works and Shipped sections!';
   }
-  if (lower.includes('contact') || lower.includes('github') || lower.includes('linkedin') || lower.includes('reach')) {
-    return 'Connect with Vishal on LinkedIn (linkedin.com/in/vishal-kumar-26443128b), GitHub (github.com/vishuukj), or send a message using the Contact form below!';
+  if (lower.includes('contact') || lower.includes('github') || lower.includes('reach')) {
+    return 'Explore all 53 repositories at github.com/utsav-kumar7856891309 or send a message using the Contact form at the bottom of the page.';
   }
-  return "Great question! Try asking about Vishal's tech stack, flagship projects, live Vercel demos, or GitHub profile (@vishuukj).";
+  return "Great question! Try asking about Utsav's tech stack, Django/MERN projects, React Native Expo apps, or live Vercel deployments.";
 }
 
 export default function Chatbot() {
@@ -205,7 +205,7 @@ export default function Chatbot() {
     {
       id: 1,
       sender: 'bot',
-      text: "Hi! I'm Vishal's AI Assistant. Ask me about his GitHub projects, live apps, tech stack, or how to connect.",
+      text: "Hi! I'm Utsav's AI Assistant. Ask me about his 53+ GitHub projects, MERN & Django apps, React Native builds, or live demos.",
     },
   ]);
 
@@ -247,7 +247,7 @@ export default function Chatbot() {
           >
             <ChatHeader>
               <HeaderInfo>
-                <h4>Vishal&apos;s AI Bot</h4>
+                <h4>Utsav&apos;s AI Bot</h4>
                 <p>Ask me anything!</p>
               </HeaderInfo>
               <CloseBtn

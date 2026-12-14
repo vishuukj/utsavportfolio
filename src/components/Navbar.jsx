@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import styled, { keyframes } from 'styled-components';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Github, Linkedin, Mail, Sun, Moon, ExternalLink, Menu, X } from 'lucide-react';
+import { Github, Globe, Mail, Sun, Moon, ExternalLink, Menu, X } from 'lucide-react';
 
 const pulse = keyframes`
   0% {
@@ -291,7 +291,7 @@ const navItems = [
   { label: 'Home', href: '#' },
   { label: 'About', href: '#about' },
   { label: 'Journey', href: '#experience' },
-  { label: 'Open Source', href: '#community' },
+  { label: 'Highlights', href: '#community' },
   { label: 'Projects', href: '#projects' },
   { label: 'Links', href: '#platforms' },
   { label: 'Shipped', href: '#certifications' },
@@ -319,7 +319,7 @@ export default function Navbar({ theme, toggleTheme }) {
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
       >
         <PillBar $scrolled={scrolled}>
-          <Logo href="#">VK</Logo>
+          <Logo href="#">UK</Logo>
 
           <NavLinks>
             {navItems.map((item) => (
@@ -332,7 +332,7 @@ export default function Navbar({ theme, toggleTheme }) {
           <RightGroup>
             <Socials>
               <IconLink
-                href="https://github.com/vishuukj"
+                href="https://github.com/utsav-kumar7856891309"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="GitHub"
@@ -340,12 +340,12 @@ export default function Navbar({ theme, toggleTheme }) {
                 <Github size={18} />
               </IconLink>
               <IconLink
-                href="https://www.linkedin.com/in/vishal-kumar-26443128b"
+                href="https://portfolio-n9w7.vercel.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LinkedIn"
+                aria-label="Live Portfolio"
               >
-                <Linkedin size={18} />
+                <Globe size={18} />
               </IconLink>
               <IconLink href="#contact" aria-label="Contact">
                 <Mail size={18} />
@@ -357,7 +357,7 @@ export default function Navbar({ theme, toggleTheme }) {
             </ThemeButton>
 
             <ActionBtn
-              href="https://github.com/vishuukj"
+              href="https://github.com/utsav-kumar7856891309"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -392,7 +392,7 @@ export default function Navbar({ theme, toggleTheme }) {
                 </MobileNavLink>
               ))}
               <MobileActionBtn
-                href="https://github.com/vishuukj"
+                href="https://github.com/utsav-kumar7856891309"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleLinkClick}
@@ -402,7 +402,7 @@ export default function Navbar({ theme, toggleTheme }) {
               </MobileActionBtn>
               <MobileSocials>
                 <IconLink
-                  href="https://github.com/vishuukj"
+                  href="https://github.com/utsav-kumar7856891309"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="GitHub"
@@ -410,12 +410,12 @@ export default function Navbar({ theme, toggleTheme }) {
                   <Github size={20} />
                 </IconLink>
                 <IconLink
-                  href="https://www.linkedin.com/in/vishal-kumar-26443128b"
+                  href="https://portfolio-n9w7.vercel.app"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="LinkedIn"
+                  aria-label="Live Portfolio"
                 >
-                  <Linkedin size={20} />
+                  <Globe size={20} />
                 </IconLink>
                 <IconLink href="#contact" onClick={handleLinkClick} aria-label="Contact">
                   <Mail size={20} />

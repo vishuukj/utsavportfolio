@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
-import { GitBranch, Globe, Cpu, ShieldCheck } from 'lucide-react';
+import { GitBranch, Smartphone, Radio, ShieldCheck } from 'lucide-react';
 
 const CommunitySection = styled.section`
   padding: 100px 0;
@@ -101,30 +101,30 @@ const EntryDesc = styled.p`
   line-height: 1.7;
 `;
 
-const openSourceHighlights = [
+const engineeringHighlights = [
   {
     icon: GitBranch,
-    stat: '20 Public Repos · 70+ Contributions',
-    title: 'Building in Public on GitHub',
-    desc: 'Consistently shipping open-source repositories across JavaScript, TypeScript, Python, and Java — focusing on practical tools, full-stack web apps, and reproducible codebases.',
+    stat: '53 Public Repositories',
+    title: 'Consistent Open-Source Builder',
+    desc: 'Built and published 53 repositories spanning JavaScript, TypeScript, Python, PHP, and React Native — progressing from core web foundations to multi-service production apps.',
   },
   {
-    icon: Globe,
-    stat: '6+ Live Vercel Deployments',
-    title: 'Production-Ready Live Demos',
-    desc: 'From Lost & Found India and Lumen E-Commerce to Real-Time Chat, StreamVibe, 3D E-Commerce, and To-Do List — projects are shipped live so anyone can test them instantly.',
+    icon: Radio,
+    stat: 'Socket.io · Video · Streaming',
+    title: 'Real-Time Web & Media Systems',
+    desc: 'Engineered instant chat apps, live video calling platforms (Streamify), audio streaming (Songify), and social feeds (X-Clone) with low-latency event architectures.',
+  },
+  {
+    icon: Smartphone,
+    stat: 'React Native · Expo · Convex',
+    title: 'Cross-Platform Mobile Apps',
+    desc: 'Created mobile e-commerce storefronts (Expo E-Commerce), X-Clone mobile clients, and real-time productivity apps (RN Todo) with TypeScript and Expo Router.',
   },
   {
     icon: ShieldCheck,
-    stat: 'DPDP-Aligned · RBAC · Audit Logs',
-    title: 'Privacy-First Civic Architecture',
-    desc: 'Designed multi-tenant civic software with hidden ownership verification clues, role-based access control, rate limiting, and schema validation using Zod and NextAuth v5.',
-  },
-  {
-    icon: Cpu,
-    stat: 'Systems · AI Agents · Hackathons',
-    title: 'Experimental Engineering & Agents',
-    desc: 'Exploring predictive memory allocation algorithms, browser-native PDF editing with PDF.js & pdf-lib, and Python-powered AI agents and chatbots.',
+    stat: 'Razorpay · Redis · Arcjet · Django',
+    title: 'Production Payments & Security',
+    desc: 'Integrated Razorpay checkout, Cloudinary uploads, Redis caching, SendGrid mailers, JWT auth, Helmet/Arcjet rate limiting, and Django audit-logged workflows.',
   },
 ];
 
@@ -133,12 +133,12 @@ export default function Community() {
     <CommunitySection id="community">
       <div className="container">
         <HeaderWrap>
-          <SectionHeading>Building in Public</SectionHeading>
+          <SectionHeading>Engineering Highlights</SectionHeading>
           <Bar />
         </HeaderWrap>
 
         <HighlightsGrid>
-          {openSourceHighlights.map((item, idx) => {
+          {engineeringHighlights.map((item, idx) => {
             const Icon = item.icon;
             return (
               <HighlightCard

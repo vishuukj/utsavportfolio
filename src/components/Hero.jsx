@@ -100,15 +100,15 @@ const PortraitImg = styled.div`
   width: 100%;
   height: 100%;
   border-radius: 32px;
-  background-image: url('/assets/profile-vishal.jpg');
+  background-image: url('/assets/profile-utsav.png');
   background-size: cover;
-  background-position: center;
+  background-position: center top;
   background-color: var(--color-surface);
-  filter: grayscale(10%) contrast(1.08);
+  filter: grayscale(8%) contrast(1.06);
   transition: filter 0.4s ease, transform 0.4s ease;
 
   &:hover {
-    filter: grayscale(0%) contrast(1.15);
+    filter: grayscale(0%) contrast(1.12);
     transform: scale(1.03);
   }
 `;
@@ -298,7 +298,7 @@ const itemVariants = {
   },
 };
 
-const heroSkills = ['Next.js', 'React', 'TypeScript', 'Node.js'];
+const heroSkills = ['MERN Stack', 'React Native', 'Python / Django', 'TypeScript'];
 
 export default function Hero() {
   return (
@@ -316,30 +316,30 @@ export default function Hero() {
           transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
         >
           <PortraitFrame>
-            <PortraitImg role="img" aria-label="Vishal Kumar portrait" />
+            <PortraitImg role="img" aria-label="Utsav Kumar portrait" />
           </PortraitFrame>
         </PortraitWrapper>
 
         <RightCol>
           <AvailabilityBadge variants={itemVariants}>
             <span style={{ fontSize: '1.1rem', lineHeight: 1 }}>🟠</span>
-            BUILDING IN PUBLIC · OPEN TO COLLABORATE
+            53+ PUBLIC REPOS · OPEN TO OPPORTUNITIES
           </AvailabilityBadge>
 
           <Intro variants={itemVariants}>I AM</Intro>
 
-          <HeroTitle variants={itemVariants}>VISHAL KUMAR</HeroTitle>
+          <HeroTitle variants={itemVariants}>UTSAV KUMAR</HeroTitle>
 
           <TypewriterWrap variants={itemVariants}>
             <TypeAnimation
               sequence={[
-                'Technical Founder',
+                'Full-Stack MERN Developer',
                 1500,
-                'Full-Stack Developer',
+                'React Native & Expo Builder',
                 1500,
-                'Next.js & React Builder',
+                'Python & Django Engineer',
                 1500,
-                'Systems Problem Solver',
+                'Real-Time Systems Builder',
                 1500,
               ]}
               wrapper="span"
@@ -349,8 +349,8 @@ export default function Hero() {
           </TypewriterWrap>
 
           <Subtitle variants={itemVariants}>
-            Building useful things and learning in public. Small, useful work
-            over vague claims.
+            Crafting full-stack web applications, cross-platform Expo mobile
+            apps, and real-time communication platforms with clean architecture.
           </Subtitle>
 
           <SkillPills variants={itemVariants}>
